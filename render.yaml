@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: arbiscan-engine
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn --workers 1 --threads 4 app:app
